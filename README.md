@@ -4,6 +4,8 @@ Proyek mata kuliah **Data Mining**, Program Studi D4 Teknologi Rekayasa Komputer
 
 Setiap kelompok mengerjakan **satu proyek penelitian** dari data yang dikumpulkan sendiri secara legal, lalu menuliskannya menjadi **artikel jurnal untuk dipublikasikan**. Repositori ini berisi seluruh proses penelitian kami, mulai dari pengumpulan data sampai evaluasi model, supaya hasilnya bisa diperiksa dan diulang.
 
+![Pipeline penelitian: pengumpulan data, persiapan, pelabelan, ekstraksi fitur, pemodelan, evaluasi](pipeline_ml.png)
+
 ## Proyek
 
 | Proyek | Deskripsi |
